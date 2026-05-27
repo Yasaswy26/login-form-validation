@@ -1,0 +1,91 @@
+/* Form.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to right, #fdfbfb, #ebedee);
+  }
+  
+  .container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .login-form {
+    width: 380px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  }
+  
+  .login-form h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 700;
+  }
+  
+  .input-group {
+    margin-bottom: 22px;
+  }
+  
+  .input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #444;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dcdcdc;
+    border-radius: 12px;
+    font-size: 15px;
+    background: #f9f9f9;
+    color: #333;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+  }
+  
+  .input-group input::placeholder {
+    color: #999;
+  }
+  
+  .input-group input:focus {
+    border-color: #6c63ff;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(108, 99, 255, 0.2);
+  }
+  
+  button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(to right, #6c63ff, #5a54e8);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(108, 99, 255, 0.3);
+  }
+  
+  .error {
+    color: #ff4d6d;
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 500;
+  }
